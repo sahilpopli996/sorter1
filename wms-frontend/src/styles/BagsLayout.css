@@ -1,0 +1,135 @@
+/* ================= PAGE ================= */
+.bags-page {
+  padding: 1.2rem 2rem 2rem;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #151c2f 0%, #050816 60%);
+  color: #e5e7eb;
+}
+
+/* ================= TITLE ================= */
+.bags-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  margin-bottom: 1rem;
+  color: #f9fafb;
+}
+
+/* ================= LAYOUT ================= */
+.bags-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* 🔥 reduced vertical gap */
+}
+
+/* Top & Bottom sections */
+.bags-section {
+  display: flex;
+  justify-content: center;
+  gap: 56px;
+}
+
+/* Column block */
+.bags-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Each row */
+.bags-row {
+  display: flex;
+  gap: 50px;
+  height: 66px; /* 🔥 compact but readable */
+}
+
+/* Spacer between left & right in bottom */
+.bags-spacer {
+  width: 72px;
+}
+
+/* ================= BAG TILE ================= */
+.bag-tile {
+  width: 70px;
+  height: 66px;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  border-radius: 12px;
+  border: 2px solid #1e293b;
+  text-align: center;
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  transition: all 0.18s ease;
+}
+
+.bag-tile:hover {
+  transform: translateY(-2px);
+  border-color: #334155;
+}
+
+/* Active bag */
+.bag-tile.active {
+  border-color: #ff0a1d;
+  box-shadow: 0 0 12px rgba(59,130,246,0.45);
+  background: linear-gradient(180deg, #0b1f3a, #020617);
+}
+
+/* ================= TEXT ================= */
+.bag-code {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #c7d2fe;
+  letter-spacing: 0.5px;
+}
+
+.bag-count {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 2px;
+  color: #e5e7eb;
+}
+
+/* ================= TROLLEY ================= */
+.trolley {
+  height: 34px;
+  background: linear-gradient(90deg, #e5e7eb, #f3f4f6);
+  color: #020617;
+  border-radius: 20px;
+  line-height: 40px;
+  text-align: center;
+
+  font-weight: 700;
+  letter-spacing: 4px;
+  font-size: 0.85rem;
+
+  margin: 2px 0;
+}
+
+/* ================= POPUP ================= */
+.wbn-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wbn-list li {
+  padding: 6px 4px;
+  border-bottom: 1px solid #1e293b;
+  font-size: 0.85rem;
+}
+
+.empty-text {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+/* ================= LOADING ================= */
+.bags-loading {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}

@@ -1,0 +1,78 @@
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.4), 
+        rgba(0, 0, 0, 0.4)
+      ),
+      url("../../images/login.jpg") center/cover no-repeat; /* replace with your warehouse image */
+  }
+  
+  .login-box {
+    background: #fff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    animation: fadeInUp 0.6s ease;
+  }
+  
+  .wms-title {
+    font-weight: 700;
+    color: #0d6efd;
+  }
+  
+  .wms-subtitle {
+    font-size: 0.9rem;
+    color: #6c757d;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      transform: translateY(30px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  
+  .loader-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #1e293b; /* dark background for contrast */
+  }
+  .lottie-overlay {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at center, #0f172a, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 9999;
+    color: #fff;
+  }
+  
+  .lottie-container {
+    text-align: center;
+    width: 320px;
+  }
+  
+  .loading-title {
+    margin-top: 10px;
+    font-size: 1.4rem;
+    color: #facc15;
+    font-weight: 600;
+  }
+  
+  .loading-subtitle {
+    margin-top: 4px;
+    color: #cbd5e1;
+  }

@@ -1,0 +1,20 @@
+.username{
+    background: linear-gradient(135deg, rgba(242, 87, 10, 1.0), rgba(234, 151, 54, 1.0));
+    font-weight: 500;
+    font-size: 1.0rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    color: white;
+    padding: 1px 25px;
+    border-radius: 25px;
+    margin-bottom: 5px;
+}
+.calibratestatus{
+    background: linear-gradient(135deg, rgb(219, 218, 218), rgb(116, 115, 114));
+    font-weight: 500;
+    font-size: 1.0rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    color: white;
+    padding: 1px 25px;
+    border-radius: 25px;
+    margin-bottom: 5px;
+}
